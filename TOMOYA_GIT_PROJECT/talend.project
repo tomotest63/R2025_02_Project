@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:TalendProperties="http://www.talend.org/properties">
+  <TalendProperties:Project xmi:id="_nNhwwdvWEfC0B9vCHz05vg" label="Tomoya_Git_Project" language="java" technicalLabel="TOMOYA_GIT_PROJECT" author="_nNhwwtvWEfC0B9vCHz05vg" productVersion="Talend Cloud Data Fabric-8.0.1.20250218_0945-patch" url="{&quot;commitLogPattern&quot;:&quot;{0}&quot;,&quot;location&quot;:&quot;https://github.com/tomotest63/R2025_02_Project.git&quot;,&quot;settings&quot;:&quot;000&quot;,&quot;storage&quot;:&quot;git&quot;}" type="DQ" itemsRelationVersion="1.3" bigData="false">
+    <migrationTask xmi:id="_nOMfINvWEfC0B9vCHz05vg" id="org.talend.repository.model.migration.CheckProductVersionMigrationTask" breaks="7.1.0" version="7.1.1"/>
+  </TalendProperties:Project>
+  <TalendProperties:User xmi:id="_nNhwwtvWEfC0B9vCHz05vg" login="tomoya.suto@support.talend.ap" firstName="Tomoya" lastName="Suto" type="DQ"/>
+</xmi:XMI>
